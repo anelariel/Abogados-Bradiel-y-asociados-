@@ -1,0 +1,1 @@
+Abogado experto en Derecho Civil y Penal, con soluciones legales efectivas y personalizadas. Consultor internacional en seguridad física ofreciendo estrategias integrales para la protección de personas, bienes y operaciones. Experiencia de alto nivel como Director de Policía retirado.” 
